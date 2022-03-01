@@ -25,3 +25,9 @@
 _Hint: You actually can install all the dependencies on a single-line commands!_
 
 > `$ npm i discord.js @discordjs/builders @discordjs/rest discord-api-types discord-player @discordjs/voice @discordjs/opus`
+
+***
+## additional dev-guide for Linux
+
+* You need to install build-essential for software compiling _(required for `npm install` for certain packages / dependencies to build and compile)_
+> `$ sudo apt install build-essential`
